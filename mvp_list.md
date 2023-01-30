@@ -7,7 +7,7 @@ BananaBnB, an AirBnB clone.
 ## New account creation, login, and guest/demo login (02/03/2023, 2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can receive errors when their invalid information to sign up and login 
+* Users can receive errors when they input invalid information to sign up and login 
 
 ## 2. Listing (02/05/2023, 2 days)
 * Users can view all available listings
