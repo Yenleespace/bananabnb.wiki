@@ -71,5 +71,7 @@
     login: ["Incorrect email/password combination"],
     reservationForm: ["Reservation dates are not valid"]
   },
-  session: { currentUserId: 1 }
+  session: { 
+    currentUserId: 1
+  }
 }
