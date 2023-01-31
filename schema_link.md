@@ -26,6 +26,9 @@
 |`title`|string|not null|
 |`description`|text|not null|
 |`address`|string|not null|
+|`state`|string|not null|
+|`city`|string|not null|
+|`zip_code`|integer|not null|
 |`price`|float|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
