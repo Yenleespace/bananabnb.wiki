@@ -20,5 +20,4 @@
 
 ### `reservations`
 * `POST /api/reservations` - create a reservation
-* `PATCH /api/reservations/:id` - edit a reservation
 * `DELETE /api/reservations/:id` - cancel a reservation
