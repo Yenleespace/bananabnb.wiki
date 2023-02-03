@@ -8,7 +8,7 @@
   * `SessionForm`
 
 * `/signup`
-  *`SessionForm`
+  * `SessionForm`
 
 * `/user`
   * `UserShow`
@@ -16,7 +16,7 @@
 * `/listings`
   * `ListingIndex`
 
-* `/listings:listingId`
+* `/listings/:listingId`
   * `BookingForm`
   * `ReviewIndex`
   * `Map`
