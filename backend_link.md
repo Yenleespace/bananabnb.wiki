@@ -20,7 +20,7 @@
 * `PATCH /api/listings/:id` - edit a listing
 
 ### `reviews`
-* `GET /api/reviews/:id` - a retrieving a review
+* `GET /api/reviews` - review index
 * `POST /api/reviews` - for creating a review
 * `PATCH /api/reviews/:id` - for updating a review
 * `DELETE /api/reviews/:id`-  for deleting a review
