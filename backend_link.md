@@ -17,6 +17,13 @@
 * `GET /api/listing/:id` - one specific listing
 * `POST /api/listings` - creates a new listing
 * `DELETE /api/listings/:id` - delete a listing
+* `PATCH /api/listings/:id` - edit a listing
+
+### `reviews`
+* `GET /api/reviews/:id` - a retrieving a review
+* `POST /api/reviews` - for creating a review
+* `PATCH /api/reviews/:id` - for updating a review
+* `DELETE /api/reviews/:id`-  for deleting a review
 
 ### `reservations`
 * `POST /api/reservations` - create a reservation
