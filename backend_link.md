@@ -20,10 +20,10 @@
 * `PATCH /api/listings/:id` - edit a listing
 
 ### `reviews`
-* `GET /api/reviews` - review index
-* `POST /api/reviews` - for creating a review
-* `PATCH /api/reviews/:id` - for updating a review
-* `DELETE /api/reviews/:id`-  for deleting a review
+* `GET /api/listing/:listing_id/reviews` - get relevant reviews for listing
+* `POST /api/listing/:listing_id/reviews` - create a review for listing
+* `PATCH /api/reviews/:id` - update a review
+* `DELETE /api/reviews/:id`- delete a review
 
 ### `reservations`
 * `POST /api/reservations` - create a reservation
